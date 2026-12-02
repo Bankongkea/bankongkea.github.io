@@ -1,0 +1,55 @@
+Privacy Policy
+Effective Date: September 9, 2026
+
+This Privacy Policy applies to the PDF Scanner application (hereby referred to as "the App") for mobile devices that was created by Ban Kongkea. This service is provided at no cost and is intended for use "as is."
+
+This page is used to inform users regarding our policies with the collection, use, and disclosure of Personal Information if anyone decides to use the App.
+
+1. Information Collection and Use
+For a better experience while using the App, we may require you to provide us with certain personally identifiable information or grant specific device permissions. The App is designed with privacy in mind, and the core functionality of document scanning and PDF generation occurs locally on your device.
+
+Permissions We Request:
+
+Camera Access: The App requires access to your device's camera strictly for the purpose of capturing images of documents, receipts, whiteboards, or other materials you choose to scan. We do not record video or capture images in the background.
+
+Storage Access (Photos/Media/Files): The App requires read and write access to your device's local storage (utilizing Scoped Storage where applicable). This permission is solely used to:
+
+Import existing images from your gallery to convert them into PDFs.
+
+Save generated PDF files and scanned images to your device's local directories.
+
+Allow you to view, modify, and manage the PDFs you have created within the App.
+
+Local Processing:
+All document scanning, image-to-PDF conversion, and cropping processes are performed locally on your device. We do not upload your scanned documents, photos, or generated PDFs to our servers or any third-party servers. Your files remain entirely on your device unless you explicitly choose to share them or back them up using third-party services (e.g., sharing via email or uploading to Google Drive).
+
+2. Automatically Collected Data & Third-Party Services
+While the App does not collect your personal documents, we may use third-party services that collect, monitor, and analyze technical data to help improve the App's performance and user experience.
+
+These third-party providers may collect anonymous data such as your device's Internet Protocol ("IP") address, device name, operating system version, the time and date of your use of the App, and other diagnostic data.
+
+[Google Play Services]
+
+[Google Analytics for Firebase]
+
+[Firebase Crashlytics]
+
+[AdMob]
+
+3. Data Security
+We value your trust in using our App. Because your scanned documents and generated PDFs are stored locally on your device, the security of this data relies on the security of your device itself. We strongly recommend setting up device-level security (such as a PIN, pattern, or biometric lock) to protect your files from unauthorized access.
+
+4. Links to Other Sites
+The App may contain links to other sites or allow you to share your PDFs via third-party applications. If you click on a third-party link or share a document via another app, you will be directed to that site or service. Note that these external sites and services are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites or applications. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+
+5. Children's Privacy
+The App does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to take the necessary actions.  
+
+6. Changes to This Privacy Policy  
+We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted.  
+
+7. Contact Us
+If you have any questions, suggestions, or concerns regarding this Privacy Policy or the App's data practices, do not hesitate to contact us:
+
+Developer: Ban Kongkea
+Email: bankongkea1993@gamil.com
