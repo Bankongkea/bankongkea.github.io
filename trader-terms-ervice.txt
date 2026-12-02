@@ -1,0 +1,39 @@
+Terms of Service: PDF Document Scanner
+Effective Date: November 4, 2026
+
+
+1. Acceptance of Terms
+By downloading, installing, or using the PDF Document Scanner mobile application ("the App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, do not use the App.
+
+2. License to Use
+The developer, Ban Kongkea, grants you a revocable, non-exclusive, non-transferable, limited license to download, install, and use the App strictly in accordance with these Terms strictly for your personal or internal business purposes.
+
+3. Data Privacy and Local Processing
+The App utilizes on-device machine learning (Android ML Kit) for document recognition and scanning. All document processing occurs locally on your device. The App utilizes Android Scoped Storage to save your scanned PDF documents securely. We do not upload, store, or transmit your scanned documents, images, or personal files to external servers.
+
+4. Advertising and Third-Party Services
+The App is provided free of charge and is supported by in-app advertisements. By using the App, you acknowledge and agree that we may display third-party advertisements. These third-party ad networks may collect anonymized device identifiers and usage data to provide personalized ads in accordance with their respective privacy policies.
+
+5. Prohibited Conduct
+You agree not to:
+Reverse engineer, decompile, or disassemble any part of the App.
+Use the App to scan, generate, or distribute illegal, infringing, or unauthorized materials.
+Attempt to bypass or disable the advertising modules embedded within the App.
+
+6. Intellectual Property
+All intellectual property rights in the App, including its underlying code, UI design, and branding, are owned by Ban Kongkea. Using the App does not grant you any ownership rights to its design or intellectual property.
+
+7. Disclaimer of Warranties
+The App is provided on an "AS IS" and "AS AVAILABLE" basis. While we strive for accurate scanning and reliable document generation, we make no warranties, express or implied, regarding the accuracy, reliability, or flawless operation of the App.
+
+8. Limitation of Liability
+To the maximum extent permitted by applicable law, in no event shall the developer be liable for any indirect, incidental, special, or consequential damages arising out of or in connection with your use of the App, including but not limited to loss of data, documents, or business interruptions.
+
+9. Changes to These Terms
+We reserve the right to modify or replace these Terms at any time. Material changes will be communicated through an update to the App or via the Google Play Store listing. Continued use of the App following any changes constitutes acceptance of the new Terms.
+
+10. Contact Information
+If you have any questions regarding these Terms or the App, please contact:
+Developer: Ban Kongkea
+Location: Phnom Penh, Cambodia
+Email: bankongkea1993@gmail.com
