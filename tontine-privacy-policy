@@ -1,0 +1,70 @@
+# Privacy Policy
+
+**App Name:** តុងទីន (Tongtin)
+**Developer:** Ban Kongkea
+**Effective Date:** December 23, 2026
+**Last Updated:** December 23, 2026
+
+Ban Kongkea ("we," "our," or "us") built the **តុងទីន (Tongtin)** mobile application as a utility tool for managing traditional rotating savings records. This Privacy Policy explains how information is handled when you use the app on Android or iOS devices.
+
+## 1. Record-Keeping Tool Disclaimer
+
+តុងទីន (Tongtin) is strictly a local calculation, record-keeping, and lucky-wheel utility. It is **not** a bank, financial institution, lender, or payment processor. The app does not hold, transfer, collect, or process real money, bank accounts, or payment cards. All financial contributions, bids, and payouts take place directly between group members outside the app.
+
+## 2. Information We Collect and Store
+
+### A. Data You Enter (Stored Locally on Your Device)
+We do not require you to create an account or sign in. All records you create inside the app—including group names, member names, KHR/USD contribution amounts, living and dead share statuses, bidding records, payout schedules, lucky-wheel entries, and draw history—are stored locally on your device using Android Room database (Android) or Apple SwiftData (iOS), along with local app preferences (such as language or display settings).
+
+We do not upload, view, sell, or store your rotating savings records on our own servers.
+
+### B. Data Processed by Third-Party SDKs
+To keep the app free and stable, the app may integrate standard third-party services provided by Google:
+
+* **Google AdMob (Advertising):** May process your device's Advertising ID (Android GAID or iOS IDFA, only where permitted by system settings and consent), IP address, approximate location derived from IP address, device and OS details, and ad interaction data to display and measure advertisements.
+* **Firebase Crashlytics (Diagnostics):** May process crash logs, stack traces, installation identifiers, device model, OS version, and app version to help diagnose crashes and improve stability.
+
+## 3. How Information Is Used
+
+* **App Functionality:** Your locally stored records are used exclusively on your device to calculate payouts, track shares and rounds, and run lucky-wheel draws.
+* **Stability and Diagnostics:** Diagnostic data received through Firebase Crashlytics is used only to identify and fix technical bugs and crashes.
+* **Advertising:** Data processed by Google AdMob is used to serve, cap, and measure advertisements within the app in accordance with Google's privacy terms and your device preferences.
+
+## 4. Data Sharing and Third-Party Providers
+
+We do not sell your personal information, and we do not share your rotating savings records with anyone. The only data transmitted off your device is the technical, diagnostic, or advertising data processed directly by our third-party SDK providers:
+
+* **Google AdMob** (advertising and ad measurement)
+* **Firebase Crashlytics** (crash reporting and diagnostics)
+
+We may also disclose information if strictly required to comply with applicable law or valid legal process.
+
+## 5. Data Security
+
+All rotating savings data you enter remains inside your device's protected local app storage sandbox. Any network communication performed by integrated third-party SDKs (such as Google AdMob or Firebase Crashlytics) is encrypted in transit using HTTPS/TLS. Please keep your device locked with a passcode or biometrics, as we cannot recover or protect data on an unlocked or lost device.
+
+## 6. Data Retention and Deletion
+
+* **Local App Data:** Because group records, member entries, and draw history stay solely on your device, you control them directly. You can delete individual groups or entries inside the app at any time, or permanently erase all stored records by clearing the app's storage (Android) or uninstalling the app (Android/iOS).
+* **Third-Party SDK Data:** Diagnostic logs and advertising identifiers processed by Google AdMob and Firebase Crashlytics are retained according to Google's standard retention schedules.
+
+## 7. Your Choices and Privacy Rights
+
+* **Reset or Limit Ad Tracking:** On Android, you can reset or delete your Advertising ID in your device's Settings under Privacy / Ads. On iOS, you can limit ad tracking through the App Tracking Transparency prompt or in Settings under Privacy & Security / Tracking.
+* **Data Access & Inquiries:** Depending on your region (including under GDPR or CCPA where applicable), you may have rights to inquire about, access, correct, or request deletion of personal data. Because we do not operate user accounts or store your savings records on our servers, uninstalling the app removes all local records immediately; for any questions regarding this Privacy Policy or SDK disclosures, contact us directly using the details below.
+
+## 8. Children's Privacy
+
+តុងទីន (Tongtin) is intended for general adult use as a financial record-keeping utility and is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information to us, please contact us so we can address it promptly.
+
+## 9. Changes to This Privacy Policy
+
+We may update this Privacy Policy when adding new features, changing integrated SDKs, or meeting updated app store requirements. Any updates will be published on this page with a revised "Last Updated" date. Continued use of the app after changes are posted constitutes acceptance of the updated policy.
+
+## 10. Contact Us
+
+If you have any questions, concerns, or privacy requests regarding តុងទីន (Tongtin), please contact:
+
+* **Developer:** Ban Kongkea
+* **Email:** bankongkea1993@gmail.com
+* **Location:** Phnom Penh, Cambodia
