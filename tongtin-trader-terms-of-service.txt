@@ -1,0 +1,92 @@
+# Terms of Service
+
+**App Name:** តុងទីន (Tongtin)
+**Developer:** Ban Kongkea
+**Effective Date:** December 23, 2026
+**Last Updated:** December 23, 2026
+
+Welcome to **តុងទីន (Tongtin)**. These Terms of Service ("Terms") govern your download, access, and use of the តុងទីន (Tongtin) mobile application on Android and iOS devices ("App"), provided by **Ban Kongkea** ("we," "our," or "us").
+
+By downloading, installing, or using the App, you agree to be bound by these Terms and our accompanying Privacy Policy. If you do not agree to these Terms, do not use the App.
+
+## 1. Nature of the App & Financial Disclaimer
+
+តុងទីន (Tongtin) is strictly a **local calculation, record-keeping, and lucky-wheel utility** designed to help users organize records for traditional rotating savings groups (commonly known as *tongtin* or *tontine*).
+
+* **Not a Financial Institution:** The App is **not** a bank, microfinance institution, lender, investment platform, escrow service, licensed payment processor, or money transmitter.
+* **No Real-Money Handling:** The App does not collect, hold, transfer, invest, lend, or safeguard real money, bank accounts, KHQR payments, or payment cards.
+* **No Financial or Legal Advice:** Calculations, interest estimates, payout schedules, and living/dead share trackers are provided solely as organizational aids. They do not constitute financial, accounting, tax, or legal advice.
+* **No Responsibility for Group Outcomes:** Traditional rotating savings groups operate purely on trust and offline agreements among participants. We are not a party to any group created or tracked in the App and bear **no responsibility or liability** for member defaults, unpaid contributions, late payments, mismanaged pools, fraud, or disputes between group organizers and members.
+
+## 2. Lucky-Wheel & Random Draw Disclaimer
+
+The built-in lucky-wheel feature is provided solely as a convenience and entertainment tool to help groups randomly select round winners or turn order. It is **not** online gambling, wagering, or a real-money sweepstakes. No real-world prizes, credits, or cash payouts are offered or funded by the developer.
+
+## 3. Eligibility
+
+The App is intended for use by adults (18 years of age or older, or the age of majority in your jurisdiction) managing personal or group record-keeping. The App is not directed to children under 13.
+
+## 4. License Grant
+
+Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the App on compatible mobile devices that you own or control for lawful personal or group record-keeping purposes.
+
+## 5. Prohibited Conduct
+
+You agree **not** to:
+
+* Copy, modify, translate, distribute, sell, lease, sublicense, or create derivative works from the App.
+* Reverse engineer, decompile, disassemble, or attempt to extract the source code of the App, except where explicitly permitted by applicable law.
+* Use the App to promote, facilitate, or conceal illegal financial schemes, unlicensed banking activity, fraud, harassment, or any unlawful conduct.
+* Interfere with, disrupt, manipulate, or attempt to bypass security features, license checks, or third-party advertisements (including generating fraudulent ad clicks or impressions).
+
+## 6. User-Entered Data & Local Storage
+
+* **Local-Only Storage:** Group names, member names, KHR/USD contribution amounts, living and dead share records, bidding logs, payout histories, and wheel entries are stored locally on your device (using Room on Android or SwiftData on iOS). We do not maintain cloud accounts or remote backups of your records.
+* **Accuracy & Verification:** You are solely responsible for the accuracy of the figures and member data you enter, and for independently verifying all KHR/USD calculations and payouts before exchanging real money.
+* **Data Loss Risk:** Uninstalling the App, clearing app storage/cache, performing a factory reset, or losing/damaging your device will permanently erase your locally stored records unless you maintain your own separate backups or records.
+
+## 7. Third-Party Services & Advertisements
+
+The App may integrate third-party software development kits (SDKs), including **Google AdMob** (for displaying advertisements) and **Firebase Crashlytics** (for diagnostics and stability). Your interaction with third-party advertisements, external links, or services is governed by those providers' own terms and privacy policies. We do not endorse or assume responsibility for any third-party content, products, or services displayed through ads.
+
+## 8. Intellectual Property
+
+The App—including its software code, visual design, interface layout, graphics, icons, logos, and branding—is owned by Ban Kongkea and protected by applicable copyright, trademark, and intellectual property laws. You retain full ownership of the group names, member records, and notes you enter into the App.
+
+## 9. Disclaimer of Warranties
+
+To the maximum extent permitted by applicable law, the App is provided on an **"AS IS"** and **"AS AVAILABLE"** basis without warranties of any kind, whether express, implied, or statutory—including, without limitation, implied warranties of merchantability, fitness for a particular purpose, accuracy, reliability, or non-infringement.
+
+We do not warrant that:
+* The App will always be uninterrupted, error-free, or compatible with every device or future OS update.
+* Calculations, rounding (particularly across KHR and USD conversions), or random wheel selections will be free of bugs or completely accurate in every scenario.
+
+## 10. Limitation of Liability
+
+To the maximum extent permitted by applicable law, Ban Kongkea shall not be liable for any indirect, incidental, special, consequential, or punitive damages—including loss of money, unpaid rotating savings balances, lost profits, loss of data, or reputational harm—arising out of or relating to your use of or inability to use the App, reliance on App calculations, or participation in any rotating savings group.
+
+Where applicable, nothing in these Terms excludes or limits liability that cannot legally be excluded or limited under applicable law.
+
+## 11. Consumer Rights (EEA & UK Users)
+
+If you are located in the European Economic Area (EEA) or the United Kingdom (UK), nothing in these Terms removes, waives, or limits any mandatory statutory consumer protection rights granted to you under applicable local law.
+
+## 12. Updates, Changes & Discontinuation
+
+We may release updates, add or remove features, change pricing or advertising configurations, or discontinue the App at any time without prior liability. We may also revise these Terms periodically by publishing the updated version with a new "Last Updated" date. Your continued use of the App after revised Terms are published constitutes acceptance of those changes.
+
+## 13. Termination
+
+You may stop using the App at any time by uninstalling it from your device. We may terminate or restrict your license to use the App if you breach these Terms. Sections covering Financial Disclaimer, Intellectual Property, Disclaimer of Warranties, Limitation of Liability, and Governing Law survive termination.
+
+## 14. Governing Law
+
+These Terms are governed by and construed in accordance with the laws of the **Kingdom of Cambodia**, without regard to conflict-of-law principles—subject to mandatory local consumer protection laws applicable to users residing in the EEA, UK, or other jurisdictions where such rights cannot be waived.
+
+## 15. Contact Information
+
+If you have questions, feedback, or legal notices regarding these Terms of Service or តុងទីន (Tongtin), please contact:
+
+* **Developer:** Ban Kongkea
+* **Email:** bankongkea1993@gmail.com
+* **Location:** Phnom Penh, Cambodia
