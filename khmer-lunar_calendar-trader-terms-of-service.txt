@@ -1,0 +1,47 @@
+Terms of Service for ប្រតិទិនខ្មែរ • Khmer Lunar Calendar
+Effective Date: December 28, 2026
+Application Name: ប្រតិទិនខ្មែរ • Khmer Lunar Calendar
+Package Name: app.kongkea.khmercalendar
+Developer: Ban Kongkea
+
+By downloading, installing, or using ប្រតិទិនខ្មែរ • Khmer Lunar Calendar ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree with these Terms, please do not use the App.
+
+1. License & Permitted Use
+We grant you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the App on compatible Android devices for your personal, non-commercial use.
+You agree not to:
+Reverse engineer, decompile, disassemble, or attempt to extract the source code of the App.
+Modify, adapt, redistribute, or resell the App or any part of its content.
+Use the App in any unlawful manner or in a way that disrupts or interferes with its advertising or network services.
+
+2. Calendar Information & Accuracy
+The App provides Khmer lunar calendar dates, Buddhist holy days (ថ្ងៃសីល), and Cambodian public holidays for general informational and convenience purposes. While we strive to ensure all calendar calculations and holiday dates are accurate, official dates may occasionally be updated or adjusted by relevant authorities. We do not guarantee 100% accuracy and are not liable for any scheduling errors, missed events, or decisions made based on the App's data.
+
+3. Third-Party Services & Advertisements
+The App is free to use and displays advertisements provided by Google AdMob. By using the App, you acknowledge that:
+Third-party ads are served directly by Google and its advertising partners, and we do not endorse or take responsibility for the content, products, or services advertised.
+Any interactions with third-party ads or external websites are solely between you and the third party, governed by their respective terms and privacy policies.
+Your use of the App is also subject to our Privacy Policy, which explains how Google AdMob handles device identifiers and related data.
+
+4. Intellectual Property
+All original design elements, graphics, app branding, logos, and software code associated with ប្រតិទិនខ្មែរ • Khmer Lunar Calendar are owned by Ban Kongkea and protected by applicable intellectual property laws.
+
+5. App Availability & Updates
+We reserve the right to modify, update, suspend, or discontinue any feature of the App at any time without prior notice. We may also release updates to improve stability, fix bugs, or maintain compatibility with newer versions of Android and Google Play policies.
+
+6. Disclaimer of Warranties
+The App is provided "as is" and "as available" without warranties of any kind, whether express or implied, including but not limited to merchantability, fitness for a particular purpose, or uninterrupted availability.
+
+7. Limitation of Liability
+To the fullest extent permitted by law, Ban Kongkea shall not be liable for any indirect, incidental, special, consequential, or punitive damages—including loss of data, missed appointments, or device issues—arising out of or related to your use or inability to use the App.
+
+8. Changes to These Terms
+We may update these Terms of Service from time to time. Changes will take effect when posted with an updated Effective Date. Your continued use of the App after any changes means you accept the revised Terms.
+
+9. Governing Law
+These Terms shall be governed by and construed in accordance with the laws of the Kingdom of Cambodia, without regard to its conflict of law principles.
+
+10. Contact Us
+If you have any questions about these Terms of Service, please contact:
+Developer: Ban Kongkea
+Location: Phnom Penh, Cambodia
+Email: bankongkea1993@gmail.com
