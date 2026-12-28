@@ -1,0 +1,56 @@
+Privacy Policy for ប្រតិទិនខ្មែរ • Khmer Lunar Calendar
+
+Effective Date: December 28, 2026
+
+Application Name: ប្រតិទិនខ្មែរ • Khmer Lunar Calendar
+Package Name: app.kongkea.khmercalendar
+Developer: Ban Kongkea
+
+This Privacy Policy explains how ប្រតិទិនខ្មែរ • Khmer Lunar Calendar ("the App", "we", "our", or "us") handles information when you use our Android mobile application. We are committed to protecting your privacy and keeping the App transparent and safe to use.
+
+1. Information We Collect
+We do not require you to create an account, and we do not directly collect, store, or transmit your personal information (such as your name, email address, phone number, photos, contacts, or precise GPS location) to our own servers.
+The App's core calendar features work offline, storing lunar dates, Buddhist holy days (ថ្ងៃសីល), and Cambodian public holidays locally on your device using an on-device database (Room).
+
+2. Local Device Storage
+Any preferences, saved settings, or local app state are stored strictly on your device. This data:
+Never leaves your device to any developer-controlled server.
+Can be cleared at any time by going to your device's Settings → Apps → ប្រតិទិនខ្មែរ → Storage → Clear Data, or by uninstalling the App.
+
+3. Third-Party Services & Advertising (Google AdMob)
+To keep the App free to use, it integrates Google AdMob to display advertisements.
+When ads are loaded, Google AdMob and its third-party ad partners may automatically collect and process certain information, including:
+Device or Other IDs: Google Advertising ID (AAID).
+App Interactions & Diagnostics: Ad impressions, clicks, crash logs, and performance metrics.
+Approximate Location: Derived from your IP address (not precise GPS location) to serve region-relevant ads and prevent fraud.
+Device Information: Device model, Android OS version, screen size, and language settings.
+This information is collected and processed by Google in accordance with their policies:
+Google Privacy Policy: [https://policies.google.com/privacy](https://policies.google.com/privacy)
+Google AdMob & Partner Technologies: [https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
+
+4. Device Permissions
+ប្រតិទិនខ្មែរ • Khmer Lunar Calendar requests only the minimum permissions necessary:
+Internet / Network State: Used to load advertisements via Google AdMob and verify basic connectivity. Core lunar calendar features remain usable offline.
+Advertising ID (com.google.android.gms.permission.AD_ID): Required by Google AdMob to deliver ads, measure ad performance, and detect invalid traffic.
+Notifications (optional, if reminders are enabled): Used strictly to send local reminders for Buddhist holy days (ថ្ងៃសីល) or public holidays.
+We do not request access to your camera, microphone, contacts, SMS, call logs, or precise GPS location.
+
+5. Advertising Choices & Opt-Out
+You can manage your ad preferences, opt out of personalized advertising, or reset/delete your Advertising ID at any time on your Android device via:
+Settings → Google → Ads (or Settings → Privacy → Ads, depending on your device).
+Where required by law (such as in the EEA, UK, or other applicable regions), the App may display a consent prompt allowing you to choose between personalized and non-personalized ads.
+
+6. Children's Privacy
+This App is intended for a general audience and does not knowingly collect personal information from children under the age of 13. If you believe a child has provided personal data through a third-party service integrated into the App, please contact us so we can take appropriate action.
+
+7. Data Security
+Core calendar data is stored locally on your device rather than on external developer servers. Any data transmitted by Google AdMob (or other Google Play Services SDKs) is encrypted in transit using HTTPS/TLS.
+
+8. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time to reflect app updates, ad configuration changes, or Google Play policy requirements. Any updates will be reflected by changing the Effective Date at the top of this page. Continued use of the App after changes are posted constitutes acceptance of the updated policy.
+
+9. Contact Us
+If you have any questions or concerns about this Privacy Policy or ប្រតិទិនខ្មែរ • Khmer Lunar Calendar, please contact us:
+Developer: Ban Kongkea
+Location: Phnom Penh, Cambodia
+Email: bankongkea1993.com
